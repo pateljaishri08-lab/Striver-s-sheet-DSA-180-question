@@ -1,23 +1,10 @@
-class Solution {
-public:
-    vector<int> primeTillN(int n) {
-        vector<int> ans;
+bool isPrime(int n){
+    if(n<=1) return false;
 
-        for (int i = 2; i <= n; i++) {
-            bool isPrime = true;
-
-            for (int j = 2; j < i; j++) {
-                if (i % j == 0) {
-                    isPrime = false;
-                    break;
-                }
-            }
-
-            if (isPrime == true) {
-                ans.push_back(i);
-            }
+    for (int i=2; i<n; i++){
+        if(n %i  == 0){
+            return false;
         }
-
-        return ans;
     }
-};
+    return true;
+}
