@@ -1,10 +1,11 @@
 #include <iostream>
 using namespace std;
 
+// Prime check function
 bool isPrime(int n) {
     if (n <= 1) return false;
 
-    for (int i = 2; i * i <= n; i++) {
+    for (int i = 2; i * i < n; i++) {
         if (n % i == 0) {
             return false;
         }
@@ -14,22 +15,21 @@ bool isPrime(int n) {
 }
 
 int main() {
+    int count = 0;
     int n;
+    cout << "Enter the upper limit: ";
     cin >> n;
 
-    int arr[n];
+    for (int i = 1; i <= n; i++) {
 
-    // Array input
-    for (int i = 0; i < n; i++) {
-        cin >> arr[i];
-    }
-
-    // Print prime numbers
-    for (int i = 0; i < n; i++) {
-        if (isPrime(arr[i])) {
-            cout << arr[i] << " ";
+        if (isPrime(i)) {
+            cout << i << " ";
+            count++;
         }
+
     }
+
+    cout << "\nTotal prime numbers between 1 and " << n << ": " << count << endl;
 
     return 0;
 }
