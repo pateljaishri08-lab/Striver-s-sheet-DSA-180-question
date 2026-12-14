@@ -1,26 +1,24 @@
-
-#include <bits/stdc++.h>
+#include <iostream>
 using namespace std;
 
 int main() {
-    int n = 153;
-    int temp = n;
-    int sum = 0;
+    int n, original, sum = 0;
+    cin >> n;
 
-    int digits = to_string(n).length();
+    original = n;
 
-    while (temp > 0) {
-        int digit = temp % 10;
-
-        sum += pow(digit, digits);
-
-        temp = temp / 10;
+    while (n > 0) {
+        int digit = n % 10;
+        sum = sum + (digit * digit * digit);
+        n = n / 10;
     }
 
-    if (sum == n)
+    if (sum == original) {
         cout << "Armstrong Number";
-    else
+    }
+    else {
         cout << "Not Armstrong Number";
+    }
 
     return 0;
 }
