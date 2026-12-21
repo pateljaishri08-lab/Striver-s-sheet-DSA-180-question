@@ -1,3 +1,7 @@
+// Harshad Number: Aisa number jo apne digits ke sum se completely divide ho jata hai, use Harshad Number kehte hain.
+
+
+
 
 #include <iostream>
 using namespace std;
