@@ -1,0 +1,1 @@
+// Palindrome Number: Aisa number jo reverse karne par bhi same rahta hai, use Palindrome Number kehte hain.
