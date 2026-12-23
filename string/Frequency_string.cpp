@@ -1,0 +1,30 @@
+//  Kisi string mein har character kitni baar repeat ho raha hai, uski counting ko frequency kehte hain.
+
+
+
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    string s;
+
+    cout << "Enter a string: ";
+    cin >> s;
+
+    int freq[26] = {0};
+
+    for (int i = 0; i < s.length(); i++) {
+        freq[s[i] - 'a']++;
+    }
+
+    
+    for (int i = 0; i < 26; i++) {
+        if (freq[i] > 0) {
+            cout << char('a' + i) << " = " << freq[i] << endl;
+        }
+    }
+
+    return 0;
+}
