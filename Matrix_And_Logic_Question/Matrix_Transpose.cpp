@@ -7,7 +7,11 @@ using namespace std;
 
 int main()
 {
+
+    
     int n[3][3], i, j;
+
+
 
     cout << "Enter Matrix Elements:" << endl;
 
