@@ -1,0 +1,1 @@
+//  Ek square matrix mein dono diagonals (left to right aur right to left) ke elements ko add karna Diagonal Sum kehlata hai.
