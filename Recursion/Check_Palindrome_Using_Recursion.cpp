@@ -1,0 +1,1 @@
+//  Palindrome ka matlab hota hai aisa word jo aage aur peeche dono taraf se same read hota hai. Jaise MADAM, LEVEL, NITIN.
